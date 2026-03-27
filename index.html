@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>IELTS Reading: The Step Pyramid of Djoser | Enhanced Vocabulary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg-body: #f0f4fa; --text-primary: #1a2c3e; --b1-color: #e6b422; --b2-color: #2c9c6e; --c1-color: #d45c8c; --c2-color: #9b59b6; --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.05); --radius-xl: 28px; --radius-lg: 20px; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(145deg, #eef2f9 0%, #e2eaf5 100%); height: 100vh; overflow: hidden; font-size: 0.85rem; }
+        .dashboard { display: flex; height: 100%; width: 100%; }
+        .reading-section { width: 58%; background: rgba(255, 255, 255, 0.96); overflow-y: auto; padding: 1.6rem 2rem; border-radius: 0 var(--radius-xl) var(--radius-xl) 0; box-shadow: 10px 0 30px -10px rgba(0, 0, 0, 0.08); border-right: 1px solid rgba(0, 0, 0, 0.05); }
+        .quiz-section { width: 42%; background: #f9fbfd; overflow-y: auto; padding: 1.6rem 1.5rem; border-left: 1px solid rgba(0, 0, 0, 0.05); }
+        .reading-section::-webkit-scrollbar, .quiz-section::-webkit-scrollbar { width: 6px; }
+        .reading-section::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+        .reading-section::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+        h1 { font-family: 'Merriweather', serif; font-size: 1.7rem; font-weight: 700; background: linear-gradient(135deg, #1f3b4c, #2c5a6e); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.4rem; }
+        .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 5px 14px; border-radius: 60px; font-weight: 500; font-size: 0.75rem; color: #1e5f7a; text-decoration: none; transition: 0.2s; margin-bottom: 1rem; }
+        .brand-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0.5rem 0 1rem; }
+        .legend { display: flex; justify-content: center; gap: 1rem; margin: 0 0 1.4rem 0; position: sticky; top: 0; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); padding: 0.5rem 0.8rem; border-radius: 60px; z-index: 20; }
+        .dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.7rem; padding: 3px 10px; border-radius: 40px; background: white; }
+        .dot span { width: 10px; height: 10px; border-radius: 20px; display: inline-block; }
+        .v { cursor: pointer; position: relative; display: inline-block; font-weight: 600; border-radius: 10px; padding: 0 2px; transition: background 0.1s; font-size: inherit; }
+        .v.b1 { background: rgba(230, 180, 34, 0.12); border-bottom: 1.5px solid var(--b1-color); }
+        .v.b2 { background: rgba(44, 156, 110, 0.1); border-bottom: 1.5px solid var(--b2-color); }
+        .v.c1 { background: rgba(212, 92, 140, 0.1); border-bottom: 1.5px solid var(--c1-color); }
+        .v.c2 { background: rgba(155, 89, 182, 0.1); border-bottom: 1.5px solid var(--c2-color); }
+        .dynamic-tooltip { position: fixed; z-index: 10000; background: #1e2f3c; color: #f0f3f8; border-radius: 20px; padding: 12px 16px; width: 300px; max-width: 85vw; font-size: 0.75rem; line-height: 1.45; box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); pointer-events: none; font-family: 'Inter', sans-serif; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.1); }
+        .dynamic-tooltip b { color: #f7d44a; display: block; margin-bottom: 5px; font-size: 0.85rem; }
+        .dynamic-tooltip i { font-size: 0.65rem; color: #bfd7e5; display: inline-block; margin-bottom: 6px; }
+        .dynamic-tooltip .synonym { margin-top: 6px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 5px; color: #b9e6c9; font-size: 0.7rem; }
+        p { font-family: 'Merriweather', serif; font-size: 0.9rem; line-height: 1.65; color: #1f2f3c; margin-bottom: 1.2rem; text-align: justify; }
+        .vocab-table { width: 100%; border-collapse: collapse; margin: 2rem 0 1rem; background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06); font-size: 0.75rem; }
+        .vocab-table th { background: linear-gradient(135deg, #1f3e48 0%, #2c5a6e 100%); color: white; padding: 12px 10px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+        .vocab-table td { padding: 10px 10px; border-bottom: 1px solid #eef2f8; transition: background 0.2s ease; }
+        .vocab-table tr:hover td { background: #f8fbfe; }
+        .word-cell { font-weight: 700; }
+        .level-badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.65rem; font-weight: 600; margin-left: 6px; }
+        .quiz-card { background: white; border-radius: 22px; margin-bottom: 22px; padding: 1rem 1.2rem; border: 1px solid #eef2f8; box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; }
+        .opt { display: block; width: 100%; text-align: left; padding: 10px 14px; margin: 6px 0; background: #ffffff; border: 1.5px solid #e2e9f0; border-radius: 50px; font-weight: 500; font-size: 0.8rem; cursor: pointer; transition: 0.2s; }
+        .opt:hover:not(:disabled) { background: #eef6fc; border-color: #7fbbd3; transform: scale(0.98); }
+        .correct { background: #d9f0e3 !important; border-color: #2c9c6e !important; }
+        .wrong { background: #ffe6ea !important; border-color: #e06c7c !important; }
+        .explanation { margin-top: 0.8rem; background: #f2f6f9; border-radius: 18px; padding: 10px 14px; font-size: 0.75rem; border-left: 4px solid #2c9c6e; display: none; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+        .score-area { background: linear-gradient(105deg, #1f3e48 0%, #17323b 100%); border-radius: 40px; padding: 8px 16px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; font-size: 0.8rem; }
+        .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 5px 14px; cursor: pointer; font-size: 0.7rem; transition: 0.2s; }
+        .reset-quiz:hover { background: rgba(255,255,245,0.35); transform: scale(0.96); }
+        .quiz-header-brand { background: #eef2f9; border-radius: 40px; padding: 8px 15px; margin-bottom: 18px; text-align: center; font-size: 0.8rem; font-weight: 500; display: inline-block; width: 100%; }
+        .section-title { font-size: 1.1rem; font-weight: 700; margin: 20px 0 10px; padding-bottom: 5px; border-bottom: 2px solid var(--b2-color); color: #1f3e48; }
+        .matching-grid { display: flex; flex-direction: column; gap: 12px; margin: 15px 0; }
+        .match-row { display: flex; flex-direction: column; background: #f8fafc; padding: 8px 12px; border-radius: 16px; }
+        .match-row-header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .match-word { font-weight: 700; width: 110px; color: #1e5f7a; }
+        .match-select { flex: 1; padding: 8px 12px; border-radius: 40px; border: 1.5px solid #e2e9f0; background: white; font-size: 0.8rem; cursor: pointer; }
+        .match-detail { margin-top: 8px; padding: 8px; background: #eef2f9; border-radius: 12px; font-size: 0.7rem; display: none; }
+        .match-detail.show { display: block; }
+        .matching-submit { background: #2c9c6e; color: white; border: none; padding: 8px 20px; border-radius: 40px; margin-top: 10px; cursor: pointer; font-weight: 600; transition: 0.2s; }
+        @media (max-width: 950px) { .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: 50%; border-radius: 0; } body { overflow: auto; height: auto; } .dashboard { height: auto; } }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <div class="reading-section">
+        <div style="text-align:center;">
+            <h1><i class="fas fa-pyramid"></i> The Step Pyramid of Djoser</h1>
+            <div class="brand-group">
+                <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fas fa-graduation-cap"></i> IELTS VĂN THẮNG - Academic Hub</a>
+            </div>
+        </div>
+        <div class="legend">
+            <div class="dot"><span style="background: var(--b1-color);"></span> B1 (Intermediate)</div>
+            <div class="dot"><span style="background: var(--b2-color);"></span> B2 (Upper-Int)</div>
+            <div class="dot"><span style="background: var(--c1-color);"></span> C1 (Advanced)</div>
+            <div class="dot"><span style="background: var(--c2-color);"></span> C2 (Proficient)</div>
+        </div>
+
+        <!-- READING PASSAGE with all requested vocabulary highlighted (including prior to & stacking) -->
+        <p><strong>A.</strong> The <span class="v b1" data-word="pyramids" data-level="b1">pyramids</span> are the most famous <span class="v b2" data-word="monuments" data-level="b2">monuments</span> of <span class="v b1" data-word="ancient" data-level="b1">ancient</span> <span class="v b1" data-word="Egypt" data-level="b1">Egypt</span> and still hold <span class="v b1" data-word="enormous" data-level="b1">enormous</span> interest for people in the <span class="v b1" data-word="present" data-level="b1">present</span> day. These <span class="v b1" data-word="grand" data-level="b1">grand</span>, impressive <span class="v b2" data-word="tributes" data-level="b2">tributes</span> to the memory of the Egyptian kings have become linked with the country even though other cultures, such as the Chinese and Mayan, also built pyramids. The <span class="v b2" data-word="evolution" data-level="b2">evolution</span> of the pyramid form has been written and argued about for centuries. However, there is no question that, as far as Egypt is concerned, it began with one monument to one king designed by one brilliant <span class="v b2" data-word="architect" data-level="b2">architect</span>: the Step Pyramid of Djoser at Saqqara.</p>
+        <p><strong>B.</strong> Djoser was the first king of the Third Dynasty of Egypt and the first to build in stone. <span class="v b2" data-word="prior to" data-level="b2">Prior to</span> Djoser's <span class="v b2" data-word="reign" data-level="b2">reign</span>, <span class="v b1" data-word="tombs" data-level="b1">tombs</span> were <span class="v b2" data-word="rectangular" data-level="b2">rectangular</span> monuments made of dried clay brick, which covered underground <span class="v b2" data-word="passages" data-level="b2">passages</span> where the <span class="v b2" data-word="deceased" data-level="b2">deceased</span> person was <span class="v b1" data-word="buried" data-level="b1">buried</span>. For reasons which remain unclear, Djoser's main <span class="v b1" data-word="official" data-level="b1">official</span>, whose name was Imhotep, <span class="v c1" data-word="conceived" data-level="c1">conceived</span> of building a taller, more impressive tomb for his king by <span class="v b1" data-word="stacking" data-level="b1">stacking</span> stone <span class="v b2" data-word="slabs" data-level="b2">slabs</span> on top of one another, <span class="v b2" data-word="progressively" data-level="b2">progressively</span> making them smaller, to form the shape now known as the Step Pyramid. Djoser is thought to have <span class="v b1" data-word="reigned" data-level="b1">reigned</span> for 19 years, but some historians and scholars <span class="v b2" data-word="attribute" data-level="b2">attribute</span> a much longer time for his rule, <span class="v b2" data-word="owing to" data-level="b2">owing to</span> the number and size of the monuments he built.</p>
+        <p><strong>C.</strong> The Step Pyramid has been <span class="v b1" data-word="thoroughly" data-level="b1">thoroughly</span> <span class="v b1" data-word="examined" data-level="b1">examined</span> and <span class="v b2" data-word="investigated" data-level="b2">investigated</span> over the last century, and it is now known that the building process went through many different stages. Historian Marc Van de Mieroop comments on this, writing 'Much <span class="v b2" data-word="experimentation" data-level="b2">experimentation</span> was involved, which is especially clear in the construction of the pyramid in the center of the <span class="v b2" data-word="complex" data-level="b2">complex</span>. It had several plans ... before it became the first Step Pyramid in history, piling six levels on top of one another ... The weight of the enormous mass was a challenge for the builders, who placed the stones at an inward <span class="v c1" data-word="incline" data-level="c1">incline</span> in order to prevent the monument breaking up.'</p>
+        <p><strong>D.</strong> When finally completed, the Step Pyramid rose 62 meters high and was the tallest structure of its time. The complex in which it was built was the size of a city in ancient Egypt and included a temple, courtyards, <span class="v b2" data-word="shrines" data-level="b2">shrines</span>, and living quarters for the priests. It covered a region of 16 hectares and was surrounded by a wall 10.5 meters high. The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then ringed by a <span class="v b2" data-word="trench" data-level="b2">trench</span> 750 meters long and 40 meters wide. The false doors and the trench were <span class="v c1" data-word="incorporated" data-level="c1">incorporated</span> into the complex to <span class="v b2" data-word="discourage" data-level="b2">discourage</span> unwanted visitors. If someone wished to enter, he or she would have needed to know <span class="v b2" data-word="in advance" data-level="b2">in advance</span> how to find the location of the true opening in the wall. Djoser was so proud of his <span class="v b2" data-word="accomplishment" data-level="b2">accomplishment</span> that he broke the tradition of having only his own name on the monument and had Imhotep's name <span class="v b1" data-word="carved" data-level="b1">carved</span> on it as well.</p>
+        <p><strong>E.</strong> The <span class="v b2" data-word="burial chamber" data-level="b2">burial chamber</span> of the tomb, where the king's body was <span class="v b2" data-word="laid to rest" data-level="b2">laid to rest</span>, was dug beneath the base of the pyramid, surrounded by a vast <span class="v b1" data-word="maze" data-level="b1">maze</span> of long tunnels that had rooms off them to <span class="v b2" data-word="discourage" data-level="b2">discourage</span> robbers. One of the most mysterious discoveries found inside the pyramid was a large number of stone vessels. Over 40,000 of these vessels, of various forms and shapes, were discovered in storerooms off the pyramid's underground passages. They are <span class="v b2" data-word="inscribed" data-level="b2">inscribed</span> with the names of <span class="v b1" data-word="rulers" data-level="b1">rulers</span> from the First and Second Dynasties of Egypt and made from different kinds of stone. There is no agreement among <span class="v b2" data-word="scholars" data-level="b2">scholars</span> and <span class="v b2" data-word="archaeologists" data-level="b2">archaeologists</span> on why the <span class="v b2" data-word="vessels" data-level="b2">vessels</span> were placed in the tomb of Djoser or what they were supposed to <span class="v b2" data-word="represent" data-level="b2">represent</span>. The archaeologist Jean-Philippe Lauer, who <span class="v b2" data-word="excavated" data-level="b2">excavated</span> most of the pyramid and complex, believes they were originally stored and then given a 'proper burial' by Djoser in his pyramid to <span class="v b2" data-word="honour" data-level="b2">honour</span> his <span class="v c1" data-word="predecessors" data-level="c1">predecessors</span>. There are other historians, however, who claim the vessels were <span class="v b2" data-word="dumped" data-level="b2">dumped</span> into the <span class="v b2" data-word="shafts" data-level="b2">shafts</span> as yet another attempt to prevent <span class="v b2" data-word="grave robbers" data-level="b2">grave robbers</span> from getting to the king's burial chamber.</p>
+        <p><strong>F.</strong> Unfortunately, all of the <span class="v c1" data-word="precautions" data-level="c1">precautions</span> and <span class="v c1" data-word="intricate" data-level="c1">intricate</span> design of the underground network did not prevent ancient robbers from finding a way in. Djoser's grave goods, and even his body, were stolen at some point in the past and all archaeologists found were a small number of his valuables <span class="v b2" data-word="overlooked" data-level="b2">overlooked</span> by the <span class="v b1" data-word="thieves" data-level="b1">thieves</span>. There was enough left throughout the pyramid and its complex, however, to <span class="v b1" data-word="astonish" data-level="b1">astonish</span> and amaze the archaeologists who excavated it.</p>
+        <p><strong>G.</strong> Egyptologist Miroslav Verner writes, 'Few monuments hold a place in human history as significant as that of the Step Pyramid in Saqqara ... It can be said without <span class="v b2" data-word="exaggeration" data-level="b2">exaggeration</span> that this pyramid complex <span class="v b2" data-word="constitutes" data-level="b2">constitutes</span> a <span class="v c1" data-word="milestone" data-level="c1">milestone</span> in the <span class="v b2" data-word="evolution" data-level="b2">evolution</span> of monumental stone architecture in Egypt and in the world as a whole.' The Step Pyramid was a <span class="v b2" data-word="revolutionary advance" data-level="b2">revolutionary advance</span> in architecture and became the <span class="v c2" data-word="archetype" data-level="c2">archetype</span> which all the other great pyramid builders of Egypt would follow.</p>
+
+        <table class="vocab-table" id="vocab-table">
+            <thead>运转<th>📖 Word</th><th>🔊 IPA</th><th>🇻🇳 Meaning</th><th>🔁 Synonym(s)</th></tr>
+            <tbody id="vocab-table-body"></tbody>
+        </table>
+    </div>
+
+    <div class="quiz-section">
+        <div class="score-area">
+            <span><i class="fas fa-trophy"></i> MASTERY SCORE</span>
+            <span class="score-badge" id="scoreDisplay">0 / 44</span>
+            <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+        </div>
+        <div class="quiz-header-brand">
+            <i class="fas fa-chalkboard-teacher"></i> <strong>IELTS VĂN THẮNG - Academic Hub</strong> — <a href="https://www.facebook.com/nvtielts/" target="_blank">facebook.com/nvtielts</a>
+        </div>
+        <h1 style="font-size: 1.4rem; margin-bottom: 0.3rem;"><i class="fas fa-question-circle"></i> Vocabulary & Comprehension Quiz</h1>
+        <div id="quiz-container"></div>
+    </div>
+</div>
+
+<script>
+    // =========== COMPLETE VOCABULARY DATABASE (including prior to and stacking) ===========
+    const vocabulary = [
+        { w: "pyramids", lvl: "b1", en: "monumental structures with a square base and triangular sides", vn: "Kim tự tháp", syn: "monuments, tombs", ipa: "/ˈpɪr.ə.mɪdz/" },
+        { w: "monuments", lvl: "b2", en: "structures built to remember a person/event", vn: "Công trình kỷ niệm", syn: "memorials, landmarks", ipa: "/ˈmɒn.jə.mənts/" },
+        { w: "ancient", lvl: "b1", en: "very old, from a long time ago", vn: "Cổ đại", syn: "old, antique", ipa: "/ˈeɪn.ʃənt/" },
+        { w: "Egypt", lvl: "b1", en: "country in North Africa", vn: "Ai Cập", syn: "—", ipa: "/ˈiː.dʒɪpt/" },
+        { w: "enormous", lvl: "b1", en: "extremely large", vn: "To lớn", syn: "huge, immense", ipa: "/ɪˈnɔː.məs/" },
+        { w: "present", lvl: "b1", en: "current time", vn: "Hiện tại", syn: "current, now", ipa: "/ˈprez.ənt/" },
+        { w: "grand", lvl: "b1", en: "magnificent, impressive", vn: "Hùng vĩ", syn: "majestic, splendid", ipa: "/ɡrænd/" },
+        { w: "tributes", lvl: "b2", en: "acts or statements showing respect", vn: "Sự tôn vinh", syn: "honors, acknowledgments", ipa: "/ˈtrɪb.juːts/" },
+        { w: "evolution", lvl: "b2", en: "gradual development", vn: "Sự tiến hóa", syn: "development, progress", ipa: "/ˌiː.vəˈluː.ʃən/" },
+        { w: "architect", lvl: "b2", en: "person who designs buildings", vn: "Kiến trúc sư", syn: "designer, planner", ipa: "/ˈɑː.kɪ.tekt/" },
+        { w: "tombs", lvl: "b1", en: "burial places", vn: "Ngôi mộ", syn: "graves, sepulchers", ipa: "/tuːmz/" },
+        { w: "rectangular", lvl: "b2", en: "shaped like a rectangle", vn: "Hình chữ nhật", syn: "oblong", ipa: "/rekˈtæŋ.ɡjə.lər/" },
+        { w: "passages", lvl: "b2", en: "long narrow ways through a building", vn: "Lối đi", syn: "corridors, tunnels", ipa: "/ˈpæs.ɪ.dʒɪz/" },
+        { w: "buried", lvl: "b1", en: "placed underground", vn: "Được chôn cất", syn: "interred, entombed", ipa: "/ˈber.id/" },
+        { w: "official", lvl: "b1", en: "person with authority in an organization", vn: "Quan chức", syn: "officer, administrator", ipa: "/əˈfɪʃ.əl/" },
+        { w: "progressively", lvl: "b2", en: "gradually, step by step", vn: "Dần dần", syn: "increasingly, stepwise", ipa: "/prəˈɡres.ɪv.li/" },
+        { w: "reigned", lvl: "b1", en: "ruled as a king/queen", vn: "Trị vì", syn: "governed, ruled", ipa: "/reɪnd/" },
+        { w: "thoroughly", lvl: "b1", en: "in a complete and detailed way", vn: "Kỹ lưỡng", syn: "completely, exhaustively", ipa: "/ˈθɝː.ə.li/" },
+        { w: "examined", lvl: "b1", en: "inspected carefully", vn: "Được kiểm tra", syn: "inspected, studied", ipa: "/ɪɡˈzæm.ɪnd/" },
+        { w: "in advance", lvl: "b2", en: "beforehand", vn: "Trước", syn: "ahead of time", ipa: "phrase" },
+        { w: "carved", lvl: "b1", en: "cut into a surface", vn: "Được khắc", syn: "engraved, etched", ipa: "/kɑːrvd/" },
+        { w: "laid to rest", lvl: "b2", en: "buried", vn: "Được an táng", syn: "interred, entombed", ipa: "phrase" },
+        { w: "maze", lvl: "b1", en: "complex network of paths", vn: "Mê cung", syn: "labyrinth, puzzle", ipa: "/meɪz/" },
+        { w: "inscribed", lvl: "b2", en: "written or engraved on", vn: "Được khắc chữ", syn: "engraved, etched", ipa: "/ɪnˈskraɪbd/" },
+        { w: "rulers", lvl: "b1", en: "leaders, monarchs", vn: "Nhà cai trị", syn: "leaders, sovereigns", ipa: "/ˈruː.lərz/" },
+        { w: "scholars", lvl: "b2", en: "academic experts", vn: "Học giả", syn: "academics, researchers", ipa: "/ˈskɒl.ərz/" },
+        { w: "archaeologists", lvl: "b2", en: "scientists who study ancient remains", vn: "Nhà khảo cổ", syn: "excavators, historians", ipa: "/ˌɑː.kiˈɒl.ə.dʒɪsts/" },
+        { w: "vessels", lvl: "b2", en: "containers, especially for liquids", vn: "Bình, lọ", syn: "containers, pots", ipa: "/ˈves.əlz/" },
+        { w: "represent", lvl: "b2", en: "stand for, symbolize", vn: "Đại diện, tượng trưng", syn: "symbolize, depict", ipa: "/ˌrep.rɪˈzent/" },
+        { w: "honour", lvl: "b2", en: "show respect", vn: "Tôn vinh", syn: "respect, glorify", ipa: "/ˈɒn.ər/" },
+        { w: "dumped", lvl: "b2", en: "thrown away carelessly", vn: "Vứt bỏ", syn: "discarded, disposed", ipa: "/dʌmpt/" },
+        { w: "shafts", lvl: "b2", en: "long narrow vertical holes", vn: "Trục, hầm đứng", syn: "tunnels, wells", ipa: "/ʃɑːfts/" },
+        { w: "overlooked", lvl: "b2", en: "missed or not noticed", vn: "Bị bỏ qua", syn: "missed, neglected", ipa: "/ˌəʊ.vəˈlʊkt/" },
+        { w: "thieves", lvl: "b1", en: "people who steal", vn: "Kẻ trộm", syn: "robbers, burglars", ipa: "/θiːvz/" },
+        { w: "astonish", lvl: "b1", en: "surprise greatly", vn: "Làm kinh ngạc", syn: "amaze, stun", ipa: "/əˈstɒn.ɪʃ/" },
+        { w: "exaggeration", lvl: "b2", en: "statement that makes something seem larger", vn: "Sự phóng đại", syn: "overstatement, hyperbole", ipa: "/ɪɡˌzædʒ.əˈreɪ.ʃən/" },
+        { w: "constitutes", lvl: "b2", en: "forms, makes up", vn: "Cấu thành", syn: "comprises, represents", ipa: "/ˈkɒn.stɪ.tjuːts/" },
+        { w: "revolutionary advance", lvl: "b2", en: "major progressive change", vn: "Bước tiến mang tính cách mạng", syn: "breakthrough, leap forward", ipa: "phrase" },
+        { w: "deceased", lvl: "b2", en: "dead person", vn: "Người đã khuất", syn: "departed, late", ipa: "/dɪˈsiːst/" },
+        { w: "conceived", lvl: "c1", en: "formed an idea", vn: "Hình thành ý tưởng", syn: "devised, imagined", ipa: "/kənˈsiːvd/" },
+        { w: "slabs", lvl: "b2", en: "flat thick pieces of stone", vn: "Phiến đá", syn: "blocks, panels", ipa: "/slæbz/" },
+        { w: "attribute", lvl: "b2", en: "regard as caused by", vn: "Quy cho", syn: "ascribe, credit", ipa: "/əˈtrɪb.juːt/" },
+        { w: "owing to", lvl: "b2", en: "because of", vn: "Bởi vì", syn: "due to, thanks to", ipa: "phrase" },
+        { w: "investigated", lvl: "b2", en: "examined systematically", vn: "Điều tra", syn: "explored, studied", ipa: "/ɪnˈves.tɪ.ɡeɪ.tɪd/" },
+        { w: "experimentation", lvl: "b2", en: "process of testing", vn: "Thử nghiệm", syn: "trials, research", ipa: "/ɪkˌsper.ɪ.menˈteɪ.ʃən/" },
+        { w: "complex", lvl: "b2", en: "group of related buildings", vn: "Khu phức hợp", syn: "compound, facility", ipa: "/ˈkɒm.pleks/" },
+        { w: "incline", lvl: "c1", en: "slope or tilt", vn: "Độ dốc", syn: "slope, gradient", ipa: "/ɪnˈklaɪn/" },
+        { w: "shrines", lvl: "b2", en: "holy places", vn: "Đền thờ", syn: "sanctuaries, altars", ipa: "/ʃraɪnz/" },
+        { w: "trench", lvl: "b2", en: "long narrow ditch", vn: "Hào", syn: "ditch, channel", ipa: "/trentʃ/" },
+        { w: "incorporated", lvl: "c1", en: "included as part", vn: "Được tích hợp", syn: "integrated, combined", ipa: "/ɪnˈkɔː.pər.eɪ.tɪd/" },
+        { w: "discourage", lvl: "b2", en: "try to prevent", vn: "Ngăn cản", syn: "deter, dissuade", ipa: "/dɪˈskʌr.ɪdʒ/" },
+        { w: "accomplishment", lvl: "b2", en: "achievement", vn: "Thành tựu", syn: "achievement, feat", ipa: "/əˈkʌm.plɪʃ.mənt/" },
+        { w: "burial chamber", lvl: "b2", en: "room where dead body is placed", vn: "Phòng chôn cất", syn: "tomb, sepulchre", ipa: "phrase" },
+        { w: "excavated", lvl: "b2", en: "dug out from ground", vn: "Khai quật", syn: "unearthed, uncovered", ipa: "/ˈek.skə.veɪ.tɪd/" },
+        { w: "predecessors", lvl: "c1", en: "people who held a position before", vn: "Tiền nhiệm", syn: "forerunners, ancestors", ipa: "/ˈpriː.dɪ.ses.əz/" },
+        { w: "grave robbers", lvl: "b2", en: "people who steal from tombs", vn: "Kẻ cướp mộ", syn: "tomb raiders", ipa: "phrase" },
+        { w: "precautions", lvl: "c1", en: "measures taken to prevent harm", vn: "Biện pháp phòng ngừa", syn: "safeguards, preventive measures", ipa: "/prɪˈkɔː.ʃənz/" },
+        { w: "intricate", lvl: "c1", en: "very detailed/complex", vn: "Phức tạp, tỉ mỉ", syn: "complicated, elaborate", ipa: "/ˈɪn.trɪ.kət/" },
+        { w: "milestone", lvl: "c1", en: "important event/achievement", vn: "Cột mốc", syn: "landmark, turning point", ipa: "/ˈmaɪl.stəʊn/" },
+        { w: "archetype", lvl: "c2", en: "perfect example/model", vn: "Nguyên mẫu", syn: "prototype, epitome", ipa: "/ˈɑː.kɪ.taɪp/" },
+        // NEW entries:
+        { w: "prior to", lvl: "b2", en: "before (a time or event)", vn: "Trước khi", syn: "before, preceding", ipa: "phrase" },
+        { w: "stacking", lvl: "b1", en: "putting things on top of each other", vn: "Xếp chồng", syn: "piling, layering", ipa: "/ˈstæk.ɪŋ/" }
+    ];
+
+    // Build vocab table
+    const tbody = document.getElementById("vocab-table-body");
+    vocabulary.forEach(item => {
+        const levelBadge = `<span class="level-badge" style="background:var(--${item.lvl}-color); color:white;">${item.lvl.toUpperCase()}</span>`;
+        tbody.innerHTML += `<tr><td class="word-cell"><b style="color:var(--${item.lvl}-color)">${item.w}</b> ${levelBadge}</td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`;
+    });
+
+    // Tooltip system
+    let activeTooltip = null, hideTimeout = null;
+    function getTooltipContent(wordKey) {
+        const entry = vocabulary.find(v => v.w.toLowerCase() === wordKey.toLowerCase());
+        if (entry) {
+            return `<b>📌 ${entry.w} (${entry.lvl.toUpperCase()})</b>
+                    <i>${entry.ipa}</i><br>
+                    🇬🇧 ${entry.en}<br>
+                    🇻🇳 ${entry.vn}<br>
+                    <div class="synonym">🔁 Synonyms: ${entry.syn}</div>`;
+        } else {
+            return `<b>🔍 ${wordKey}</b><br>Academic term from passage.`;
+        }
+    }
+    function createTooltip(content, target) {
+        const rect = target.getBoundingClientRect();
+        const div = document.createElement('div');
+        div.className = 'dynamic-tooltip';
+        div.innerHTML = content;
+        document.body.appendChild(div);
+        const tr = div.getBoundingClientRect();
+        let top = rect.top - tr.height - 10, left = rect.left + rect.width/2 - tr.width/2;
+        if (top < 10) top = rect.bottom + 10;
+        if (left < 10) left = 10;
+        if (left + tr.width > window.innerWidth - 10) left = window.innerWidth - tr.width - 10;
+        div.style.top = `${top}px`; div.style.left = `${left}px`;
+        return div;
+    }
+    function showTooltip(e) {
+        const target = e.currentTarget;
+        const word = target.getAttribute('data-word');
+        if (!word) return;
+        const html = getTooltipContent(word);
+        if (hideTimeout) clearTimeout(hideTimeout);
+        if (activeTooltip) activeTooltip.remove();
+        activeTooltip = createTooltip(html, target);
+    }
+    function hideTooltip() {
+        if (hideTimeout) clearTimeout(hideTimeout);
+        hideTimeout = setTimeout(() => { if(activeTooltip){ activeTooltip.remove(); activeTooltip=null; } }, 150);
+    }
+    document.querySelectorAll('.v').forEach(el => {
+        el.addEventListener('mouseenter', showTooltip);
+        el.addEventListener('mouseleave', hideTooltip);
+        const word = el.getAttribute('data-word');
+        if(word) {
+            el.addEventListener('click', (e) => {
+                e.stopPropagation();
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(word);
+                utterance.lang = 'en-GB';
+                window.speechSynthesis.speak(utterance);
+            });
+        }
+    });
+
+    // ---------- QUIZ LOGIC (unchanged, works with new vocab) ----------
+    const part1_def = [
+        { q: "What does 'monument' mean?", correct: "A structure built to commemorate", opts: ["A small artifact","A structure built to commemorate","A type of pyramid","A royal title"] },
+        { q: "What is an 'architect'?", correct: "A person who designs buildings", opts: ["A builder","A person who designs buildings","An ancient king","A type of stone"] },
+        { q: "The word 'reign' refers to:", correct: "Period of ruling", opts: ["A royal palace","Period of ruling","A battle","A monument"] },
+        { q: "'Excavated' means:", correct: "Dug out from the ground", opts: ["Built","Destroyed","Dug out from the ground","Painted"] },
+        { q: "What are 'predecessors'?", correct: "People who held a position before", opts: ["Followers","People who held a position before","Enemies","Successors"] },
+        { q: "A 'trench' is:", correct: "A long narrow ditch", opts: ["A wall","A tall building","A long narrow ditch","A temple"] },
+        { q: "'Intricate' design means:", correct: "Very detailed and complex", opts: ["Simple","Very detailed and complex","Rough","Old"] },
+        { q: "A 'milestone' is:", correct: "An important event or achievement", opts: ["A stone marker","An important event or achievement","A small step","A pyramid"] },
+        { q: "What does 'discourage' mean?", correct: "To try to prevent", opts: ["To encourage","To try to prevent","To build","To praise"] },
+        { q: "'Archetype' means:", correct: "A perfect example or model", opts: ["A common mistake","A perfect example or model","An ancient tool","A type of tomb"] }
+    ];
+    const part2_fill = [
+        { q: "The Step Pyramid was a revolutionary __________ in architecture.", correct: "advance", opts: ["decline","advance","failure","copy"] },
+        { q: "Imhotep __________ of stacking stone slabs to form the pyramid.", correct: "conceived", opts: ["ignored","conceived","destroyed","avoided"] },
+        { q: "The builders placed stones at an inward __________ to prevent collapse.", correct: "incline", opts: ["angle","incline","curve","flat"] },
+        { q: "False doors and a trench were __________ to deter intruders.", correct: "incorporated", opts: ["removed","incorporated","ignored","hidden"] },
+        { q: "The pyramid complex included courtyards, temples and __________.", correct: "shrines", opts: ["houses","shrines","workshops","markets"] },
+        { q: "Archaeologists __________ the site and found thousands of stone vessels.", correct: "excavated", opts: ["buried","excavated","destroyed","renovated"] },
+        { q: "Djoser's __________ ruled Egypt for nearly two decades.", correct: "reign", opts: ["tomb","reign","pyramid","statue"] },
+        { q: "The __________ chamber was hidden beneath the pyramid base.", correct: "burial", opts: ["living","burial","storage","throne"] },
+        { q: "Robbers broke in despite all the __________ taken.", correct: "precautions", opts: ["mistakes","precautions","designs","traps"] },
+        { q: "The Step Pyramid became the __________ for all later pyramids.", correct: "archetype", opts: ["failure","archetype","opposite","exception"] }
+    ];
+    const part4_phrases = [
+        { q: "What does 'prior to' mean in the passage?", correct: "Before", opts: ["After","Before","During","Because of"] },
+        { q: "'Owing to' in paragraph B means:", correct: "Because of", opts: ["Despite","Because of","Instead of","In addition to"] },
+        { q: "'Laid to rest' refers to:", correct: "Buried", opts: ["Celebrated","Buried","Moved","Built"] },
+        { q: "'Broke the tradition' means:", correct: "Did something different from usual", opts: ["Followed custom","Did something different from usual","Created a new law","Destroyed a building"] }
+    ];
+    const matchingPairs = [
+        { word: "monument", definition: "memorial structure" },
+        { word: "evolution", definition: "gradual development" },
+        { word: "architect", definition: "building designer" },
+        { word: "deceased", definition: "dead person" },
+        { word: "slab", definition: "flat piece of stone" },
+        { word: "complex", definition: "group of buildings" },
+        { word: "trench", definition: "long ditch" },
+        { word: "predecessor", definition: "someone who came before" },
+        { word: "precaution", definition: "preventive measure" },
+        { word: "intricate", definition: "very detailed" },
+        { word: "milestone", definition: "important event" },
+        { word: "archetype", definition: "perfect model" }
+    ];
+
+    let part1Items = part1_def.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let part2Items = part2_fill.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let part4Items = part4_phrases.map((item, idx) => ({ type: "mcq", id: idx, q: item.q, correct: item.correct, opts: [...item.opts], answered: false }));
+    let matchingSelections = new Array(matchingPairs.length).fill("");
+    let matchingSubmitted = false, matchingScore = 0, mcqCorrect = 0;
+    let totalMCQs = part1_def.length + part2_fill.length + part4_phrases.length;
+    let totalPossible = totalMCQs + matchingPairs.length;
+
+    function formatVocabDetails(word) {
+        const info = vocabulary.find(v => v.w.toLowerCase() === word.toLowerCase()) || { en: word, vn: "", syn: "—", ipa: "—" };
+        return `<div style="margin-top:6px; border-top:1px solid #e2e9f0; padding-top:6px;"><strong>📖 ${word}</strong><br>🇬🇧 ${info.en}<br>🇻🇳 ${info.vn}<br>🔊 ${info.ipa}<br>🔁 ${info.syn}</div>`;
+    }
+    function handleMCQ(item, selected, btn, card, expDiv) {
+        if (item.answered) return;
+        item.answered = true;
+        const isCorrect = (selected === item.correct);
+        if (isCorrect) { btn.classList.add('correct'); mcqCorrect++; }
+        else { btn.classList.add('wrong'); card.querySelectorAll('.opt').forEach(b => { if (b.innerText === item.correct) b.classList.add('correct'); }); }
+        card.querySelectorAll('.opt').forEach(b => b.disabled = true);
+        let explanationHtml = `<div><strong>${isCorrect ? '✅ Correct!' : '❌ Incorrect!'}</strong></div><div><strong>Your choice:</strong> ${selected}${formatVocabDetails(selected)}</div>`;
+        if (!isCorrect) explanationHtml += `<div style="margin-top:10px;"><strong>✔ Correct answer:</strong> ${item.correct}${formatVocabDetails(item.correct)}</div>`;
+        expDiv.innerHTML = explanationHtml;
+        expDiv.style.display = 'block';
+        updateTotalScore();
+    }
+    function renderQuiz() {
+        const container = document.getElementById('quiz-container');
+        container.innerHTML = '';
+        function renderMCQSection(title, items, startNum) {
+            const titleDiv = document.createElement('div'); titleDiv.className = 'section-title'; titleDiv.innerHTML = `<i class="fas fa-list-ul"></i> ${title}`; container.appendChild(titleDiv);
+            items.forEach((item, idx) => {
+                const card = document.createElement('div'); card.className = 'quiz-card';
+                const qP = document.createElement('p'); qP.style.fontWeight = "600"; qP.style.fontSize = "0.85rem"; qP.innerHTML = `<b>${startNum + idx}. ${item.q}</b>`;
+                card.appendChild(qP);
+                const optsDiv = document.createElement('div'); const expDiv = document.createElement('div'); expDiv.className = 'explanation';
+                item.opts.forEach(opt => {
+                    const btn = document.createElement('button'); btn.className = 'opt'; btn.innerText = opt;
+                    btn.onclick = () => handleMCQ(item, opt, btn, card, expDiv);
+                    optsDiv.appendChild(btn);
+                });
+                card.appendChild(optsDiv); card.appendChild(expDiv); container.appendChild(card);
+            });
+        }
+        renderMCQSection("🧠 PART 1: Definitions", part1Items, 1);
+        renderMCQSection("✍️ PART 2: Fill-in Context", part2Items, part1Items.length+1);
+        const matchTitle = document.createElement('div'); matchTitle.className = 'section-title'; matchTitle.innerHTML = `<i class="fas fa-puzzle-piece"></i> 🔗 PART 3: Matching (Synonym/Meaning)`;
+        container.appendChild(matchTitle);
+        const matchCard = document.createElement('div'); matchCard.className = 'quiz-card';
+        const grid = document.createElement('div'); grid.className = 'matching-grid';
+        const shuffledMatches = [...matchingPairs];
+        for (let i = shuffledMatches.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [shuffledMatches[i], shuffledMatches[j]] = [shuffledMatches[j], shuffledMatches[i]]; }
+        shuffledMatches.forEach((pair) => {
+            const originalIndex = matchingPairs.findIndex(p => p.word === pair.word);
+            const row = document.createElement('div'); row.className = 'match-row';
+            const headerDiv = document.createElement('div'); headerDiv.className = 'match-row-header';
+            const wordSpan = document.createElement('span'); wordSpan.className = 'match-word'; wordSpan.innerHTML = `<strong>${pair.word}</strong>`;
+            const select = document.createElement('select'); select.className = 'match-select'; select.innerHTML = `<option value="">-- Select meaning --</option>`;
+            matchingPairs.forEach(defItem => { select.innerHTML += `<option value="${defItem.definition}">${defItem.definition}</option>`; });
+            if (matchingSubmitted) select.disabled = true;
+            if (matchingSelections[originalIndex]) select.value = matchingSelections[originalIndex];
+            select.addEventListener('change', (e) => { if (!matchingSubmitted) matchingSelections[originalIndex] = e.target.value; });
+            headerDiv.appendChild(wordSpan); headerDiv.appendChild(select); row.appendChild(headerDiv);
+            const detailDiv = document.createElement('div'); detailDiv.className = 'match-detail'; row.appendChild(detailDiv); grid.appendChild(row);
+        });
+        matchCard.appendChild(grid);
+        const submitBtn = document.createElement('button'); submitBtn.innerText = matchingSubmitted ? "✔ Matching Completed" : "Submit Matching"; submitBtn.className = 'matching-submit';
+        if (matchingSubmitted) submitBtn.disabled = true;
+        submitBtn.onclick = () => {
+            if (matchingSubmitted) return; matchingSubmitted = true; matchingScore = 0;
+            const rows = grid.querySelectorAll('.match-row');
+            rows.forEach((row, idx) => {
+                const select = row.querySelector('.match-select'); const selectedDef = select.value;
+                const wordSpan = row.querySelector('.match-word strong').innerText;
+                const originalPair = matchingPairs.find(p => p.word === wordSpan);
+                const detailDiv = row.querySelector('.match-detail');
+                const vocabInfo = vocabulary.find(v => v.w.toLowerCase() === originalPair.word) || { en: originalPair.word, vn: "", syn: "—", ipa: "—" };
+                if (selectedDef === originalPair.definition) { matchingScore++; detailDiv.innerHTML = `<i class="fas fa-check-circle" style="color:#2c9c6e;"></i> ✅ Correct! <b>${originalPair.word}</b> → ${originalPair.definition}<br>📖 ${vocabInfo.en}<br>🇻🇳 ${vocabInfo.vn}<br>🔊 ${vocabInfo.ipa}<br>🔁 ${vocabInfo.syn}`; }
+                else { detailDiv.innerHTML = `<i class="fas fa-times-circle" style="color:#d45c8c;"></i> ❌ Incorrect. Correct: ${originalPair.definition}<br><b>${originalPair.word}</b> (${vocabInfo.en})<br>🇻🇳 ${vocabInfo.vn}<br>🔊 ${vocabInfo.ipa}<br>🔁 ${vocabInfo.syn}`; }
+                detailDiv.classList.add('show'); select.disabled = true;
+            });
+            submitBtn.innerText = "Matching Completed"; submitBtn.disabled = true; updateTotalScore();
+        };
+        matchCard.appendChild(submitBtn); container.appendChild(matchCard);
+        renderMCQSection("🧩 PART 4: Phrase & Usage", part4Items, part1Items.length+part2Items.length+1);
+        updateTotalScore();
+    }
+    function updateTotalScore() { const totalMatchScore = matchingSubmitted ? matchingScore : 0; const totalCorrect = mcqCorrect + totalMatchScore; document.getElementById('scoreDisplay').innerText = `${totalCorrect} / ${totalPossible}`; }
+    function resetFullQuiz() { part1Items.forEach(i => i.answered = false); part2Items.forEach(i => i.answered = false); part4Items.forEach(i => i.answered = false); mcqCorrect = 0; matchingSelections.fill(""); matchingSubmitted = false; matchingScore = 0; renderQuiz(); }
+    renderQuiz(); document.getElementById('resetQuizBtn').addEventListener('click', resetFullQuiz);
+</script>
+</body>
+</html>
